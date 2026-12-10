@@ -63,33 +63,37 @@ Select your instance → Instance State → Terminate.
 # Output:
 
 ## Creating S3 Bucket:
-<img width="1364" height="736" alt="image" src="https://github.com/user-attachments/assets/2b2fd142-250c-407c-9e00-99e9e4c90e8a" />
+<img width="1920" height="1080" alt="Screenshot (227)" src="https://github.com/user-attachments/assets/a505524b-cfa5-4f01-9587-edd396316bbb" />
+
 
 
 
 
 
 ## Uploading Files in Bucket:
-<img width="1381" height="704" alt="image" src="https://github.com/user-attachments/assets/18d843e7-b147-41b8-8b9b-8bb034c378fc" />
+<img width="1920" height="1080" alt="Screenshot (228)" src="https://github.com/user-attachments/assets/69a26028-bbd9-45c2-a6ef-69ef335b3565" />
+
 
 
 
 
 ## Launching EC2 Instance:
-<img width="1489" height="672" alt="image" src="https://github.com/user-attachments/assets/631dd026-b0b1-4ce7-8b89-26e05dfa2f53" />
+<img width="1920" height="1080" alt="Screenshot (229)" src="https://github.com/user-attachments/assets/1eb1168f-114d-471b-9cc6-9804d22ca640" />
+
 
 
 
 
 ## Connecting Instance:
-<img width="1489" height="672" alt="image" src="https://github.com/user-attachments/assets/280aa0b2-2adf-4f53-81bb-8c76963497fa" />
+<img width="1920" height="1080" alt="Screenshot (230)" src="https://github.com/user-attachments/assets/8a1845e2-1642-48c9-bec7-3bdccbf8927b" />
+
 
 
 
 
 ## Stopping the Instance:
+<img width="1920" height="1080" alt="Screenshot (231)" src="https://github.com/user-attachments/assets/fdca98a7-461d-4dca-8c4a-f7394348dfde" />
 
-<img width="1479" height="672" alt="image" src="https://github.com/user-attachments/assets/10a83094-cca4-4d62-9bcf-4ab49472a2aa" />
 
 
 
